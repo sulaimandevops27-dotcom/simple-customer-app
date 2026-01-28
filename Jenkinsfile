@@ -93,7 +93,7 @@ pipeline {
                         sh """
                         curl -u $TOMCAT_USER:$TOMCAT_PASS \
                         -T ${warFile} \
-                        "http://44.199.202.221:8080/manager/text/deploy?path=/simplecustomerapp&update=true"
+                        "http://3.91.234.223:909/manager/text/deploy?path=/simplecustomerapp&update=true"
                         """
                     }
                 }
