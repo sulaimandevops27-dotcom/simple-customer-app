@@ -8,7 +8,7 @@ pipeline {
     environment {
         NEXUS_VERSION        = "nexus3"
         NEXUS_PROTOCOL       = "http"
-        NEXUS_URL            = "44.211.69.235:8081"
+        NEXUS_URL            = "3.86.213.189:8081"
         NEXUS_REPOSITORY     = "pipe-snapshots"
         NEXUS_CREDENTIAL_ID  = "nexus-user"
 
@@ -20,7 +20,7 @@ pipeline {
 
         stage("Clone Code") {
             steps {
-                git 'https://github.com/Waseema761/sabear_simplecutomerapp.git'
+                git 'https://github.com/sulaimandevops27-dotcom?tab=repositories'
             }
         }
 
@@ -93,7 +93,7 @@ pipeline {
                         sh """
                         curl -u $TOMCAT_USER:$TOMCAT_PASS \
                         -T ${warFile} \
-                        "http://44.199.202.221:8080/manager/text/deploy?path=/simplecustomerapp&update=true"
+                        "http://3.91.234.223:909/manager/text/deploy?path=/simplecustomerapp&update=true"
                         """
                     }
                 }
